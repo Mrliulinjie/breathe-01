@@ -1,7 +1,7 @@
 // The precache contains built, same-origin application files only.
-const version = '005e097a6660cc';
+const version = 'aaee731af395c1';
 const name = 'breathe01-web-' + version;
-const files = ["./","assets/index-Bj_tfYQg.css","assets/index-c90cdc0a7ceb57.js","icons/breathe-180.png","icons/breathe-192.png","icons/breathe-512.png","icons/breathe-mask.png","manifest.webmanifest","media/Inter-LICENSE.txt","media/forest.webp","media/glass.webp","media/inter.woff2","media/lake.webp","media/mark.svg","media/mist.webp","media/moon-glass.webp","media/night-scene.webp","media/rain.webp"];
+const files = ["./","assets/index-Bj_tfYQg.css","assets/index-Cu8P3lrJ.js","icons/breathe-180.png","icons/breathe-192.png","icons/breathe-512.png","icons/breathe-mask.png","manifest.webmanifest","media/Inter-LICENSE.txt","media/forest.webp","media/glass.webp","media/inter.woff2","media/lake.webp","media/mark.svg","media/mist.webp","media/moon-glass.webp","media/night-scene.webp","media/rain.webp"];
 const scope = self.registration.scope;
 const root = new URL('./',scope).href;
 const allowed = new Set(files.map(file=>new URL(file,scope).href));
